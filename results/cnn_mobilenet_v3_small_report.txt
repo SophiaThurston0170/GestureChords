@@ -1,0 +1,20 @@
+cnn_mobilenet_v3_small
+n=888
+accuracy=0.9944
+macro_f1=0.9944
+
+              precision    recall  f1-score   support
+
+         one      0.990     1.000     0.995        98
+       peace      0.980     1.000     0.990       100
+      two_up      0.990     0.990     0.990        96
+       three      1.000     0.980     0.990        99
+        four      0.990     1.000     0.995       100
+        palm      1.000     0.990     0.995       100
+        fist      1.000     1.000     1.000        99
+        like      1.000     0.990     0.995        97
+  no_gesture      1.000     1.000     1.000        99
+
+    accuracy                          0.994       888
+   macro avg      0.994     0.994     0.994       888
+weighted avg      0.994     0.994     0.994       888

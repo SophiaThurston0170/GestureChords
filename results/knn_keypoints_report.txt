@@ -1,0 +1,20 @@
+knn_keypoints
+n=888
+accuracy=0.9921
+macro_f1=0.9921
+
+              precision    recall  f1-score   support
+
+         one      1.000     1.000     1.000        98
+       peace      0.990     0.980     0.985       100
+      two_up      0.979     0.969     0.974        96
+       three      0.990     0.990     0.990        99
+        four      0.990     1.000     0.995       100
+        palm      0.990     1.000     0.995       100
+        fist      1.000     1.000     1.000        99
+        like      1.000     1.000     1.000        97
+  no_gesture      0.990     0.990     0.990        99
+
+    accuracy                          0.992       888
+   macro avg      0.992     0.992     0.992       888
+weighted avg      0.992     0.992     0.992       888

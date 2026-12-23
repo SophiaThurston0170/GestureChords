@@ -1,0 +1,19 @@
+experiment,model,level,accuracy,accuracy_sd
+finger_extension,mlp_keypoints,1.0,0.9955,0.0
+finger_extension,knn_keypoints,1.0,0.9921,0.0
+finger_extension,knn_keypoints + 10 calibration/gesture,1.0,0.9921,0.0
+finger_extension,mlp_keypoints,0.9,0.9944,0.0
+finger_extension,knn_keypoints,0.9,0.9955,0.0
+finger_extension,knn_keypoints + 10 calibration/gesture,0.9,0.9955,0.0
+finger_extension,mlp_keypoints,0.8,0.9944,0.0
+finger_extension,knn_keypoints,0.8,0.9955,0.0
+finger_extension,knn_keypoints + 10 calibration/gesture,0.8,0.9953,0.0005
+finger_extension,mlp_keypoints,0.7,0.9944,0.0
+finger_extension,knn_keypoints,0.7,0.9955,0.0
+finger_extension,knn_keypoints + 10 calibration/gesture,0.7,0.9926,0.0023
+finger_extension,mlp_keypoints,0.6,0.991,0.0
+finger_extension,knn_keypoints,0.6,0.9876,0.0
+finger_extension,knn_keypoints + 10 calibration/gesture,0.6,0.9725,0.0014
+finger_extension,mlp_keypoints,0.5,0.9764,0.0
+finger_extension,knn_keypoints,0.5,0.9673,0.0
+finger_extension,knn_keypoints + 10 calibration/gesture,0.5,0.9126,0.0102

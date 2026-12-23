@@ -1,0 +1,20 @@
+mlp_keypoints
+n=888
+accuracy=0.9955
+macro_f1=0.9955
+
+              precision    recall  f1-score   support
+
+         one      1.000     1.000     1.000        98
+       peace      1.000     0.990     0.995       100
+      two_up      0.990     0.990     0.990        96
+       three      1.000     0.990     0.995        99
+        four      0.990     1.000     0.995       100
+        palm      0.990     1.000     0.995       100
+        fist      1.000     1.000     1.000        99
+        like      1.000     1.000     1.000        97
+  no_gesture      0.990     0.990     0.990        99
+
+    accuracy                          0.995       888
+   macro avg      0.996     0.995     0.995       888
+weighted avg      0.996     0.995     0.995       888

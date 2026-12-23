@@ -1,0 +1,36 @@
+experiment,model,level,accuracy,accuracy_sd
+finger_coupling,mlp_keypoints,0.0,0.9955,0.0
+finger_coupling,knn_keypoints,0.0,0.9921,0.0
+finger_coupling,knn_keypoints + 5 calibration/gesture,0.0,0.9921,0.0
+finger_coupling,knn_keypoints + 10 calibration/gesture,0.0,0.9921,0.0
+finger_coupling,knn_keypoints + 25 calibration/gesture,0.0,0.9921,0.0
+finger_coupling,mlp_keypoints,0.1,0.9955,0.0
+finger_coupling,knn_keypoints,0.1,0.991,0.0
+finger_coupling,knn_keypoints + 5 calibration/gesture,0.1,0.991,0.0
+finger_coupling,knn_keypoints + 10 calibration/gesture,0.1,0.991,0.0
+finger_coupling,knn_keypoints + 25 calibration/gesture,0.1,0.991,0.0
+finger_coupling,mlp_keypoints,0.2,0.9921,0.0
+finger_coupling,knn_keypoints,0.2,0.9876,0.0
+finger_coupling,knn_keypoints + 5 calibration/gesture,0.2,0.9876,0.0
+finger_coupling,knn_keypoints + 10 calibration/gesture,0.2,0.9874,0.0011
+finger_coupling,knn_keypoints + 25 calibration/gesture,0.2,0.9878,0.0005
+finger_coupling,mlp_keypoints,0.3,0.982,0.0
+finger_coupling,knn_keypoints,0.3,0.9741,0.0
+finger_coupling,knn_keypoints + 5 calibration/gesture,0.3,0.9743,0.0005
+finger_coupling,knn_keypoints + 10 calibration/gesture,0.3,0.9748,0.0011
+finger_coupling,knn_keypoints + 25 calibration/gesture,0.3,0.9752,0.0007
+finger_coupling,mlp_keypoints,0.4,0.9392,0.0
+finger_coupling,knn_keypoints,0.4,0.9291,0.0
+finger_coupling,knn_keypoints + 5 calibration/gesture,0.4,0.9302,0.0007
+finger_coupling,knn_keypoints + 10 calibration/gesture,0.4,0.9322,0.0013
+finger_coupling,knn_keypoints + 25 calibration/gesture,0.4,0.9356,0.0028
+finger_coupling,mlp_keypoints,0.5,0.8322,0.0
+finger_coupling,knn_keypoints,0.5,0.8502,0.0
+finger_coupling,knn_keypoints + 5 calibration/gesture,0.5,0.8532,0.0009
+finger_coupling,knn_keypoints + 10 calibration/gesture,0.5,0.8568,0.0029
+finger_coupling,knn_keypoints + 25 calibration/gesture,0.5,0.8732,0.007
+finger_coupling,mlp_keypoints,0.6,0.7579,0.0
+finger_coupling,knn_keypoints,0.6,0.7579,0.0
+finger_coupling,knn_keypoints + 5 calibration/gesture,0.6,0.7655,0.0028
+finger_coupling,knn_keypoints + 10 calibration/gesture,0.6,0.7755,0.0051
+finger_coupling,knn_keypoints + 25 calibration/gesture,0.6,0.8169,0.0095

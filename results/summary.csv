@@ -1,0 +1,4 @@
+model,n_test,accuracy,accuracy_95ci,macro_f1,macro_f1_95ci,val_accuracy,ms_per_hand
+cnn_mobilenet_v3_small,888,0.994,0.989-0.999,0.994,0.989-0.999,0.989,4.51
+knn_keypoints,888,0.992,0.985-0.998,0.992,0.985-0.998,0.989,1.8
+mlp_keypoints,888,0.995,0.991-0.999,0.995,0.990-0.999,0.996,0.22
